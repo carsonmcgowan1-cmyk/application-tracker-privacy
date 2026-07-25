@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Privacy Policy — Application Tracker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    max-width: 720px;
+    margin: 50px auto;
+    padding: 0 20px;
+    color: #1a1a1a;
+    line-height: 1.6;
+  }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 32px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+  p, li { font-size: 15px; color: #333; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Application Tracker: Auto Resume Detector</h1>
+
+<p><strong>Last updated:</strong> July 25, 2026</p>
+
+<h2>What this extension does</h2>
+
+<p>Application Tracker automatically detects when you submit a resume or</p>
+<p>job application on a website, and helps you schedule and manage</p>
+<p>follow-up reminders for that application, optionally synced to Google</p>
+<p>Calendar.</p>
+
+<h2>What data we collect</h2>
+
+<p>We do not operate any servers and do not transmit your data to us or</p>
+<p>to any third party we control. All data stays on your device, with</p>
+<p>two narrow exceptions described below.</p>
+
+<p><strong>Stored locally on your device (chrome.storage):</strong></p>
+<ul>
+<li>Application records you track: company name, role title, the URL of</li>
+</ul>
+<p>the job posting, the date you applied, your chosen follow-up date,</p>
+<p>and a confidence score for how the application was detected.</p>
+<ul>
+<li>A cryptographic hash (SHA-256) of your resume file, generated</li>
+</ul>
+<p>locally on your device, used to recognize when that same file is</p>
+<p>uploaded on a job site. **The resume file itself is never stored,</p>
+<p>read into memory beyond the hashing step, or transmitted anywhere</p>
+<p>by this extension.**</p>
+<ul>
+<li>Your notification preferences (reminder timing, whether reminders</li>
+</ul>
+<p>are on/off) and, if you choose to enter them, an email address and</p>
+<p>phone number used only to populate an optional webhook payload (see</p>
+<p>below).</p>
+
+<p><strong>Read, but not stored, from pages you visit:</strong></p>
+<ul>
+<li>Page text and structured data (page titles, job-posting metadata,</li>
+</ul>
+<p>form labels) on pages you visit, used only to detect a resume</p>
+<p>submission and label it with a role/company name. This happens</p>
+<p>locally in your browser; page content is not sent to us.</p>
+
+<h2>What data leaves your device, and where</h2>
+
+<p>1. <strong>Google Calendar</strong> (only if you connect it): if you choose to sync</p>
+<p>reminders to Google Calendar, event details (role, company,</p>
+<p>reminder date) are sent directly from your browser to Google's</p>
+<p>Calendar API, using Google's own OAuth authorization. We do not</p>
+<p>see or store your Google credentials or calendar data ourselves —</p>
+<p>this is a direct connection between your browser and Google.</p>
+<p>2. <strong>A webhook URL you configure</strong> (optional): if you choose to set up</p>
+<p>email/text notifications, a small message (company, role, and your</p>
+<p>entered contact info) is sent to a webhook URL you provide and</p>
+<p>control (for example, a Zapier or Make.com automation you set up</p>
+<p>yourself). We do not operate this webhook or receive this data.</p>
+
+<p>Outside of these two cases — both of which require your explicit,</p>
+<p>active setup — no data leaves your device.</p>
+
+<h2>Data we do not collect</h2>
+
+<p>We do not collect health information, financial or payment</p>
+<p>information, authentication credentials/passwords, personal</p>
+<p>communications (emails/texts/chat content), your precise location, or</p>
+<p>your general web browsing history. The extension does not track</p>
+<p>browsing activity outside of pages where it detects a job application</p>
+<p>submission.</p>
+
+<h2>Data sharing and sale</h2>
+
+<p>We do not sell, rent, or transfer your data to third parties. We do</p>
+<p>not use your data for any purpose beyond the extension's stated</p>
+<p>function of tracking job applications and follow-up reminders. We do</p>
+<p>not use your data to determine creditworthiness or for lending</p>
+<p>purposes.</p>
+
+<h2>Your control over your data</h2>
+
+<p>You can delete any tracked application, remove your registered resume</p>
+<p>fingerprint, and disconnect Google Calendar access at any time from</p>
+<p>the extension's Settings page. Uninstalling the extension removes all</p>
+<p>locally stored data.</p>
+
+<h2>Changes to this policy</h2>
+
+<p>If this policy changes, the "Last updated" date above will be revised.</p>
+
+<h2>Contact</h2>
+
+<p>Questions about this policy can be directed to: **[your contact email</p>
+<p>here]**</p>
+
+</body>
+</html>
